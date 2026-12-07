@@ -1,0 +1,91 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgb(4, 1, 29), rgb(43, 1, 1));
+    
+}
+
+#gameplay{
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2%;
+    
+}
+
+.box{
+    border: solid black 5px;
+    height: 50%;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.box:hover{
+    cursor: pointer;
+    box-shadow: 1px 1px 1px 3px  white;
+}
+
+#rock{
+   background-image: url('Rock.jpg');
+   background-size: 100% 100%;
+}
+
+#paper{
+   background-image: url('Paper.jpg');
+   background-size: 100% 100%;
+}
+
+#scissors{
+    background-image: url('Scissors.jpg');
+    background-size: 100% 100%;
+}
+#Option{
+    height: 10vh;
+    display: flex;
+}
+
+#yourchoice{
+    color: white;
+    width: 50%; 
+    height: 100%;
+    justify-content: center;
+    display: flex;
+    
+}
+
+#cmpchoice{
+    color: white;
+    width: 50%; 
+    height: 100%;
+    justify-content: center;
+    display: flex;
+}
+
+#result{
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 30px;
+}
+
+#retry{
+    color: rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 20px;
+    font-size: xx-large;
+    margin-top: 30px;
+}
+
+#retry:hover{
+    cursor: pointer;
+}
