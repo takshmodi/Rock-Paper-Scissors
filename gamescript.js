@@ -10,6 +10,12 @@ let choice3 = "SCISSORS";
 let writtenResult = document.querySelector("#result");
 let YourChoice = document.getElementById("ychoice");
 let ComputerChoice = document.getElementById("cchoice");
+let gif1 = document.getElementById("gif1");
+let gif2 = document.getElementById("gif2");
+let gif3 = document.getElementById("gif3");
+let gif4 = document.getElementById("gif4");
+let gif5 = document.getElementById("gif5");
+let gif6 = document.getElementById("gif6");
 
 let chosen1, chosen2, a;
 a = Math.random();
@@ -72,6 +78,13 @@ console.log(chosen2);
 
 const checkresult = (() =>{
     if(chosen1 === chosen2){
+        if(chosen1 == rock){
+            gif4.style.visibility = "visible";
+        }else if(chosen1 == paper){
+            gif5.style.visibility = "visible";
+        }else{
+            gif6.style.visibility = "visible";
+        }
         console.log(result1);
         writtenResult.textContent = result1
         
@@ -79,9 +92,11 @@ const checkresult = (() =>{
     else if(chosen1 == rock){
         if(chosen2 == scissors){
             writtenResult.textContent = result2
+            gif2.style.visibility = "visible";
             console.log(result2);
         }else {
-            writtenResult.textContent = result3
+            writtenResult.textContent = result3;
+            gif1.style.visibility = "visible";
              console.log(result3);
         }
         
@@ -89,18 +104,22 @@ const checkresult = (() =>{
     else if(chosen1 == paper){
        if(chosen2 == rock){
             writtenResult.textContent = result2
+            gif1.style.visibility = "visible";
             console.log(result2);
        }else {
             writtenResult.textContent = result3
+            gif3.style.visibility = "visible";
             console.log(result3);
        }
     }
     else if(chosen1 == scissors){
         if(chosen2 == paper){
             writtenResult.textContent = result2
+            gif3.style.visibility = "visible";
             console.log(result2);
         }else{
-            writtenResult.textContent = result3
+            writtenResult.textContent = result3;
+            gif2.style.visibility = "visible";
             console.log(result3);
         }
     }
@@ -110,3 +129,5 @@ let retrybtn = document.getElementById("retry");
 retrybtn.addEventListener("click", () => {
     location.reload();
 })
+
+
